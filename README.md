@@ -24,10 +24,12 @@ This project aims and hopes to contribute to cosmology by improving our understa
 
 ## Dependencies
 
-### C++
+### Python
 
 - Python 3.10+
 - `numpy`, `matplotlib`, `scipy`, `sparse` (if you make use of sparse arrays)
+
+### C++ (yet to come)
 
 ## Installation
 
